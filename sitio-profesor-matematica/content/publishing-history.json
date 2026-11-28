@@ -456,5 +456,16 @@
     ],
     "totalPublished": 213,
     "totalScheduled": 415
+  },
+  {
+    "date": "2026-11-28T20:41:58.095Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "cuatro-operaciones-2sec-unidad2",
+      "lineas-notables-2sec-unidad2",
+      "lineas-notables-asociadas-al-triangulo-2sec-unidad2"
+    ],
+    "totalPublished": 216,
+    "totalScheduled": 412
   }
 ]
