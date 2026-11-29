@@ -478,5 +478,16 @@
     ],
     "totalPublished": 219,
     "totalScheduled": 409
+  },
+  {
+    "date": "2026-11-29T21:05:55.228Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "problemas-sobre-cuatro-operaciones-2sec-unidad2",
+      "productos-notables-2sec-unidad2",
+      "propiedades-de-los-numeros-2sec-unidad2"
+    ],
+    "totalPublished": 222,
+    "totalScheduled": 406
   }
 ]
