@@ -467,5 +467,16 @@
     ],
     "totalPublished": 216,
     "totalScheduled": 412
+  },
+  {
+    "date": "2026-11-29T08:14:13.409Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "maximo-comun-divisor-y-minimo-comun-multiplo-2sec-unidad2",
+      "mcd-y-mcm-2sec-unidad2",
+      "numeros-primos-y-compuestos-2sec-unidad2"
+    ],
+    "totalPublished": 219,
+    "totalScheduled": 409
   }
 ]
