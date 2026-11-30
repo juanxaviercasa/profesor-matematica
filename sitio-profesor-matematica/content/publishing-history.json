@@ -489,5 +489,16 @@
     ],
     "totalPublished": 222,
     "totalScheduled": 406
+  },
+  {
+    "date": "2026-11-30T09:21:42.048Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistemas-de-medidas-angulares-2sec-unidad2",
+      "sistemas-de-medidas-angulares-i-2sec-unidad2",
+      "sistemas-de-medidas-angulares-ii-2sec-unidad2"
+    ],
+    "totalPublished": 225,
+    "totalScheduled": 403
   }
 ]
