@@ -500,5 +500,16 @@
     ],
     "totalPublished": 225,
     "totalScheduled": 403
+  },
+  {
+    "date": "2026-12-01T03:28:24.187Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistemas-medidas-angulares-ii-ano-2sec-unidad2",
+      "triangulos-2sec-unidad2",
+      "cocientes-notables-2sec-unidad3"
+    ],
+    "totalPublished": 228,
+    "totalScheduled": 400
   }
 ]
