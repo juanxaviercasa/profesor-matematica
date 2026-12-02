@@ -511,5 +511,16 @@
     ],
     "totalPublished": 228,
     "totalScheduled": 400
+  },
+  {
+    "date": "2026-12-02T11:31:50.998Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "congruencia-de-triangulos-2sec-unidad3",
+      "conteo-de-caras-de-un-solido-2sec-unidad3",
+      "division-algebraica-2sec-unidad3"
+    ],
+    "totalPublished": 231,
+    "totalScheduled": 397
   }
 ]
