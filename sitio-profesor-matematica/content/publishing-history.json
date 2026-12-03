@@ -522,5 +522,16 @@
     ],
     "totalPublished": 231,
     "totalScheduled": 397
+  },
+  {
+    "date": "2026-12-03T15:32:40.816Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "metodos-operativos-2sec-unidad3",
+      "numeros-enteros-2sec-unidad3",
+      "operaciones-con-numeros-enteros-2sec-unidad3"
+    ],
+    "totalPublished": 234,
+    "totalScheduled": 394
   }
 ]
