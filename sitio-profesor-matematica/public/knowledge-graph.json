@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-03T15:32:40.859Z",
+  "generatedAt": "2026-12-04T09:51:24.015Z",
   "totalLessons": 628,
-  "publishedLessons": 234,
-  "scheduledLessons": 394,
+  "publishedLessons": 237,
+  "scheduledLessons": 391,
   "baseUrl": "https://sistemazenit.com",
   "nodes": [
     {
@@ -1958,7 +1958,7 @@
       "course": "trigonometria",
       "grade": 2,
       "appEngine": "TrigonometryCircleLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -1970,7 +1970,7 @@
       "course": "trigonometria",
       "grade": 2,
       "appEngine": "TrigonometryCircleLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -1982,7 +1982,7 @@
       "course": "trigonometria",
       "grade": 2,
       "appEngine": "TrigonometryCircleLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 0
     },

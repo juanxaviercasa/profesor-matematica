@@ -533,5 +533,16 @@
     ],
     "totalPublished": 234,
     "totalScheduled": 394
+  },
+  {
+    "date": "2026-12-04T09:51:23.972Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "r-t-de-angulos-agudos-2sec-unidad3",
+      "razones-trigonometricas-de-angulos-agudos-2sec-unidad3",
+      "razones-trigonometricas-de-un-angulo-agudo-2sec-unidad3"
+    ],
+    "totalPublished": 237,
+    "totalScheduled": 391
   }
 ]
