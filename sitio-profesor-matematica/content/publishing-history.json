@@ -544,5 +544,16 @@
     ],
     "totalPublished": 237,
     "totalScheduled": 391
+  },
+  {
+    "date": "2026-12-04T21:19:15.890Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "relaciones-de-parentesco-2sec-unidad3",
+      "tabla-de-dist-de-frec-para-datos-agrupados-2sec-unidad3",
+      "tabla-de-distribucion-de-frecuencias-para-datos-agrupados-2sec-unidad3"
+    ],
+    "totalPublished": 240,
+    "totalScheduled": 388
   }
 ]
