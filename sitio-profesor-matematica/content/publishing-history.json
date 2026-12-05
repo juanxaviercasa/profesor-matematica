@@ -566,5 +566,16 @@
     ],
     "totalPublished": 243,
     "totalScheduled": 385
+  },
+  {
+    "date": "2026-12-05T21:04:14.077Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "fracciones-2sec-unidad4",
+      "graficos-estadisticos-2sec-unidad4",
+      "graficos-estadisticos-i-2sec-unidad4"
+    ],
+    "totalPublished": 246,
+    "totalScheduled": 382
   }
 ]
