@@ -555,5 +555,16 @@
     ],
     "totalPublished": 240,
     "totalScheduled": 388
+  },
+  {
+    "date": "2026-12-05T08:42:31.879Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "triangulos-rectangulos-notables-2sec-unidad3",
+      "cuadrilateros-2sec-unidad4",
+      "factorizacion-2sec-unidad4"
+    ],
+    "totalPublished": 243,
+    "totalScheduled": 385
   }
 ]
