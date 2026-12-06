@@ -577,5 +577,16 @@
     ],
     "totalPublished": 246,
     "totalScheduled": 382
+  },
+  {
+    "date": "2026-12-06T08:28:22.069Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "graficos-estadisticos-ii-2sec-unidad4",
+      "numeros-racionales-2sec-unidad4",
+      "numeros-racionales-fracciones-2sec-unidad4"
+    ],
+    "totalPublished": 249,
+    "totalScheduled": 379
   }
 ]
