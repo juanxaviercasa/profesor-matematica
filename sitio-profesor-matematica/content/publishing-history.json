@@ -588,5 +588,16 @@
     ],
     "totalPublished": 249,
     "totalScheduled": 379
+  },
+  {
+    "date": "2026-12-06T21:02:23.678Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "operaciones-con-fracciones-2sec-unidad4",
+      "planteo-de-ecuaciones-2sec-unidad4",
+      "poligono-2sec-unidad4"
+    ],
+    "totalPublished": 252,
+    "totalScheduled": 376
   }
 ]
