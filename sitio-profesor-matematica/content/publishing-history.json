@@ -599,5 +599,16 @@
     ],
     "totalPublished": 252,
     "totalScheduled": 376
+  },
+  {
+    "date": "2026-12-07T09:19:47.338Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "poligonos-2sec-unidad4",
+      "r-t-de-angulos-notables-2sec-unidad4",
+      "razones-trigonometricas-de-angulos-notables-2sec-unidad4"
+    ],
+    "totalPublished": 255,
+    "totalScheduled": 373
   }
 ]
