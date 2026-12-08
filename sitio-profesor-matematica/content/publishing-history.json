@@ -621,5 +621,16 @@
     ],
     "totalPublished": 258,
     "totalScheduled": 370
+  },
+  {
+    "date": "2026-12-08T23:53:12.801Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "analogias-y-distribuciones-2sec-unidad5",
+      "angulos-en-la-circunferencia-2sec-unidad5",
+      "angulos-verticales-2sec-unidad5"
+    ],
+    "totalPublished": 261,
+    "totalScheduled": 367
   }
 ]
