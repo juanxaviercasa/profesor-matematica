@@ -610,5 +610,16 @@
     ],
     "totalPublished": 255,
     "totalScheduled": 373
+  },
+  {
+    "date": "2026-12-08T02:44:15.409Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "relaciones-de-tiempo-2sec-unidad4",
+      "resolucion-de-triangulos-rectangulos-2sec-unidad4",
+      "analogias-distribuciones-numericas-y-graficas-2sec-unidad5"
+    ],
+    "totalPublished": 258,
+    "totalScheduled": 370
   }
 ]

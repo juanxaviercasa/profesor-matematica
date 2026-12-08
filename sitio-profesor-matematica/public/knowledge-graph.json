@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-07T09:19:47.386Z",
+  "generatedAt": "2026-12-08T02:44:15.451Z",
   "totalLessons": 628,
-  "publishedLessons": 255,
-  "scheduledLessons": 373,
+  "publishedLessons": 258,
+  "scheduledLessons": 370,
   "baseUrl": "https://sistemazenit.com",
   "nodes": [
     {
@@ -2210,7 +2210,7 @@
       "course": "aritmetica",
       "grade": 2,
       "appEngine": "NumberTheoryLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -2222,7 +2222,7 @@
       "course": "geometria",
       "grade": 2,
       "appEngine": "GeometryInteractiveLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 16
     },
@@ -2234,7 +2234,7 @@
       "course": "razonamiento-matematico",
       "grade": 2,
       "appEngine": "LogicalReasoningLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 0
     },
