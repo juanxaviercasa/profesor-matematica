@@ -632,5 +632,16 @@
     ],
     "totalPublished": 261,
     "totalScheduled": 367
+  },
+  {
+    "date": "2026-12-09T12:15:15.803Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "circunferencia-2sec-unidad5",
+      "ecuacion-de-primer-grado-2sec-unidad5",
+      "ecuaciones-de-primer-grado-2sec-unidad5"
+    ],
+    "totalPublished": 264,
+    "totalScheduled": 364
   }
 ]
