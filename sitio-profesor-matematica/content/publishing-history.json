@@ -643,5 +643,16 @@
     ],
     "totalPublished": 264,
     "totalScheduled": 364
+  },
+  {
+    "date": "2026-12-10T03:52:32.714Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "medidas-de-tendencia-central-para-datos-sin-agrupar-2sec-unidad5",
+      "numeros-decimales-2sec-unidad5",
+      "operaciones-con-numeros-decimales-2sec-unidad5"
+    ],
+    "totalPublished": 267,
+    "totalScheduled": 361
   }
 ]
