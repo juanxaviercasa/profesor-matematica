@@ -654,5 +654,16 @@
     ],
     "totalPublished": 267,
     "totalScheduled": 361
+  },
+  {
+    "date": "2026-12-11T06:20:31.619Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "operadores-matematicos-2sec-unidad5",
+      "perimetro-y-area-de-figuras-geometricas-2sec-unidad5",
+      "perimetro-y-area-de-figuras-planas-2sec-unidad5"
+    ],
+    "totalPublished": 270,
+    "totalScheduled": 358
   }
 ]
