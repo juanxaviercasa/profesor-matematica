@@ -665,5 +665,16 @@
     ],
     "totalPublished": 270,
     "totalScheduled": 358
+  },
+  {
+    "date": "2026-12-12T06:18:44.101Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "planteo-de-ecuaciones-2sec-unidad5",
+      "problemas-con-numeros-decimales-2sec-unidad5",
+      "psicotecnico-5-secuencia-de-figuras-2sec-unidad5"
+    ],
+    "totalPublished": 273,
+    "totalScheduled": 355
   }
 ]
