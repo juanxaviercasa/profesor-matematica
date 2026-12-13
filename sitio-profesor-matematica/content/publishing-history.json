@@ -676,5 +676,16 @@
     ],
     "totalPublished": 273,
     "totalScheduled": 355
+  },
+  {
+    "date": "2026-12-13T04:59:40.727Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistema-de-ecuaciones-2sec-unidad5",
+      "cortes-estacas-campanadas-y-pastillas-2sec-unidad6",
+      "cortes-estacas-y-campanadas-2sec-unidad6"
+    ],
+    "totalPublished": 276,
+    "totalScheduled": 352
   }
 ]
