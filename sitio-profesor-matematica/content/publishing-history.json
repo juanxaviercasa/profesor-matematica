@@ -687,5 +687,16 @@
     ],
     "totalPublished": 276,
     "totalScheduled": 352
+  },
+  {
+    "date": "2026-12-14T04:05:14.199Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "cortes2c-estacas-y-campanadas-2sec-unidad6",
+      "ecuacion-cuadratica-2sec-unidad6",
+      "medidas-de-tendencia-central-para-datos-agrupados-2sec-unidad6"
+    ],
+    "totalPublished": 279,
+    "totalScheduled": 349
   }
 ]
