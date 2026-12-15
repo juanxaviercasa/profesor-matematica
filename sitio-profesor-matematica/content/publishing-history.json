@@ -698,5 +698,16 @@
     ],
     "totalPublished": 279,
     "totalScheduled": 349
+  },
+  {
+    "date": "2026-12-15T10:29:41.827Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "ordenamiento-lineal-2sec-unidad6",
+      "planos-y-mapas-a-escala-2sec-unidad6",
+      "razones-trigonometricas-de-un-angulo-en-posicion-normal-2sec-unidad6"
+    ],
+    "totalPublished": 282,
+    "totalScheduled": 346
   }
 ]
