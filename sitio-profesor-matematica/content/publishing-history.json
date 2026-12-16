@@ -709,5 +709,16 @@
     ],
     "totalPublished": 282,
     "totalScheduled": 346
+  },
+  {
+    "date": "2026-12-16T06:17:41.721Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "razones-y-proporciones-2sec-unidad6",
+      "transformaciones-geometricas-2sec-unidad6",
+      "analisis-combinatorio-2sec-unidad7"
+    ],
+    "totalPublished": 285,
+    "totalScheduled": 343
   }
 ]

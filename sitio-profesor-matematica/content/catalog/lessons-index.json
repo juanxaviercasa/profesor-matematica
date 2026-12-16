@@ -6996,7 +6996,7 @@
       "Libro del Área"
     ],
     "onionLayer": 3,
-    "publishStatus": "scheduled",
+    "publishStatus": "published",
     "scheduledDate": "2027-01-12",
     "dripBatch": 65,
     "slidesCount": 10,
@@ -7030,7 +7030,7 @@
       "Libro del Área"
     ],
     "onionLayer": 3,
-    "publishStatus": "scheduled",
+    "publishStatus": "published",
     "scheduledDate": "2027-01-12",
     "dripBatch": 65,
     "slidesCount": 10,
@@ -7064,7 +7064,7 @@
       "Libro del Área"
     ],
     "onionLayer": 3,
-    "publishStatus": "scheduled",
+    "publishStatus": "published",
     "scheduledDate": "2027-01-12",
     "dripBatch": 65,
     "slidesCount": 9,
