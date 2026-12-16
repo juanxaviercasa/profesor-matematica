@@ -720,5 +720,16 @@
     ],
     "totalPublished": 285,
     "totalScheduled": 343
+  },
+  {
+    "date": "2026-12-16T21:29:10.128Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "angulos-diedros-y-angulos-poliedros-2sec-unidad7",
+      "angulos-diedros-y-poliedros-2sec-unidad7",
+      "conteo-de-figuras-2sec-unidad7"
+    ],
+    "totalPublished": 288,
+    "totalScheduled": 340
   }
 ]
