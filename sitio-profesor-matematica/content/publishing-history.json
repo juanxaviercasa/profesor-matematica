@@ -731,5 +731,16 @@
     ],
     "totalPublished": 288,
     "totalScheduled": 340
+  },
+  {
+    "date": "2026-12-17T06:49:31.893Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "geometria-del-espacio-2sec-unidad7",
+      "inecuaciones-lineales-2sec-unidad7",
+      "inecuaciones-lineales-y-cuadraticas-2sec-unidad7"
+    ],
+    "totalPublished": 291,
+    "totalScheduled": 337
   }
 ]
