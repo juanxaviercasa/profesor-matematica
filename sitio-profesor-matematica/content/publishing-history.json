@@ -742,5 +742,16 @@
     ],
     "totalPublished": 291,
     "totalScheduled": 337
+  },
+  {
+    "date": "2026-12-17T18:10:59.749Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "magnitudes-proporcionales-2sec-unidad7",
+      "ordenamiento-circular-2sec-unidad7",
+      "poliedro-y-poliedros-regulares-2sec-unidad7"
+    ],
+    "totalPublished": 294,
+    "totalScheduled": 334
   }
 ]
