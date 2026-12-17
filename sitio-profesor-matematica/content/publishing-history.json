@@ -753,5 +753,16 @@
     ],
     "totalPublished": 294,
     "totalScheduled": 334
+  },
+  {
+    "date": "2026-12-17T22:38:30.980Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "poliedros-regulares-2sec-unidad7",
+      "reduccion-al-primer-cuadrante-2sec-unidad7",
+      "regla-de-tres-2sec-unidad7"
+    ],
+    "totalPublished": 297,
+    "totalScheduled": 331
   }
 ]
