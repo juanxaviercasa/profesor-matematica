@@ -775,5 +775,16 @@
     ],
     "totalPublished": 300,
     "totalScheduled": 328
+  },
+  {
+    "date": "2026-12-18T17:57:30.135Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "funciones-2sec-unidad8",
+      "perimetro-y-area-de-regiones-sombreadas-2sec-unidad8",
+      "porcentaje-2sec-unidad8"
+    ],
+    "totalPublished": 303,
+    "totalScheduled": 325
   }
 ]
