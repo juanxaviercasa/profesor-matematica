@@ -786,5 +786,16 @@
     ],
     "totalPublished": 303,
     "totalScheduled": 325
+  },
+  {
+    "date": "2026-12-18T22:35:34.799Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "porcentajes-2sec-unidad8",
+      "prisma-y-piramide-2sec-unidad8",
+      "probabilidades-2sec-unidad8"
+    ],
+    "totalPublished": 306,
+    "totalScheduled": 322
   }
 ]
