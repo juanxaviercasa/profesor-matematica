@@ -764,5 +764,16 @@
     ],
     "totalPublished": 297,
     "totalScheduled": 331
+  },
+  {
+    "date": "2026-12-18T06:07:16.730Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "regla-de-tres-simple-y-compuesta-2sec-unidad7",
+      "circunferencia-trigonometrica-2sec-unidad8",
+      "funcion-lineal-y-funcion-afin-2sec-unidad8"
+    ],
+    "totalPublished": 300,
+    "totalScheduled": 328
   }
 ]
