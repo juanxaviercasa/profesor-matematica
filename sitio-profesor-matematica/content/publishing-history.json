@@ -808,5 +808,16 @@
     ],
     "totalPublished": 309,
     "totalScheduled": 319
+  },
+  {
+    "date": "2026-12-19T17:26:01.023Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sucesiones-2sec-unidad8",
+      "sucesiones-numericas-y-literales-2sec-unidad8",
+      "angulos-3sec-unidad1"
+    ],
+    "totalPublished": 312,
+    "totalScheduled": 316
   }
 ]
