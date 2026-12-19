@@ -797,5 +797,16 @@
     ],
     "totalPublished": 306,
     "totalScheduled": 322
+  },
+  {
+    "date": "2026-12-19T05:52:59.202Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "progresion-aritmetica-2sec-unidad8",
+      "promedios-2sec-unidad8",
+      "solidos-de-revolucion-2sec-unidad8"
+    ],
+    "totalPublished": 309,
+    "totalScheduled": 319
   }
 ]
