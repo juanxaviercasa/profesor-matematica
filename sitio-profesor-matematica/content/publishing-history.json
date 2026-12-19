@@ -819,5 +819,16 @@
     ],
     "totalPublished": 312,
     "totalScheduled": 316
+  },
+  {
+    "date": "2026-12-19T21:49:46.374Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "conteo-de-cubos-3sec-unidad1",
+      "introduccion-a-la-estadistica-3sec-unidad1",
+      "logica-proposicional-3sec-unidad1"
+    ],
+    "totalPublished": 315,
+    "totalScheduled": 313
   }
 ]
