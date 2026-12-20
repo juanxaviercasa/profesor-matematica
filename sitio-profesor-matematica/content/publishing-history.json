@@ -852,5 +852,16 @@
     ],
     "totalPublished": 321,
     "totalScheduled": 307
+  },
+  {
+    "date": "2026-12-20T22:03:56.725Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "cocientes-notables-3sec-unidad2",
+      "congruencia-de-triangulos-3sec-unidad2",
+      "cuadrados-magicos-3sec-unidad2"
+    ],
+    "totalPublished": 324,
+    "totalScheduled": 304
   }
 ]
