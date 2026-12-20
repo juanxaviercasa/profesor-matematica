@@ -841,5 +841,16 @@
     ],
     "totalPublished": 318,
     "totalScheduled": 310
+  },
+  {
+    "date": "2026-12-20T17:35:20.296Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistema-de-medidas-angulares-3sec-unidad1",
+      "situaciones-logicas-3sec-unidad1",
+      "triangulos-3sec-unidad1"
+    ],
+    "totalPublished": 321,
+    "totalScheduled": 307
   }
 ]
