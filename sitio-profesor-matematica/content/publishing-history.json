@@ -830,5 +830,16 @@
     ],
     "totalPublished": 315,
     "totalScheduled": 313
+  },
+  {
+    "date": "2026-12-20T05:50:11.498Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "operaciones-con-polinomios-3sec-unidad1",
+      "polinomios-3sec-unidad1",
+      "razonamiento-inductivo-i-3sec-unidad1"
+    ],
+    "totalPublished": 318,
+    "totalScheduled": 310
   }
 ]
