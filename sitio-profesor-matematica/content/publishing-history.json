@@ -874,5 +874,16 @@
     ],
     "totalPublished": 327,
     "totalScheduled": 301
+  },
+  {
+    "date": "2026-12-21T21:24:28.657Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "razonamiento-inductivo-ii-3sec-unidad2",
+      "razones-trigonometricas-de-un-angulo-agudo-3sec-unidad2",
+      "rt-de-un-angulo-agudo-3sec-unidad2"
+    ],
+    "totalPublished": 330,
+    "totalScheduled": 298
   }
 ]
