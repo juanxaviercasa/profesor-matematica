@@ -863,5 +863,16 @@
     ],
     "totalPublished": 324,
     "totalScheduled": 304
+  },
+  {
+    "date": "2026-12-21T06:44:59.440Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "division-algebraica-3sec-unidad2",
+      "poligonos-3sec-unidad2",
+      "productos-notables-3sec-unidad2"
+    ],
+    "totalPublished": 327,
+    "totalScheduled": 301
   }
 ]
