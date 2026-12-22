@@ -885,5 +885,16 @@
     ],
     "totalPublished": 330,
     "totalScheduled": 298
+  },
+  {
+    "date": "2026-12-22T07:14:42.432Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistemas-de-numeracion-3sec-unidad2",
+      "tabla-de-distribucion-de-frecuencias-para-datos-sin-agrupar-3sec-unidad2",
+      "triangulos-rectangulos-notables-3sec-unidad2"
+    ],
+    "totalPublished": 333,
+    "totalScheduled": 295
   }
 ]
