@@ -918,5 +918,16 @@
     ],
     "totalPublished": 339,
     "totalScheduled": 289
+  },
+  {
+    "date": "2026-12-23T19:25:57.269Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "razones-trigonometricas-de-angulos-notables-3sec-unidad3",
+      "relaciones-de-parentesco-3sec-unidad3",
+      "resolucion-de-triangulos-rectangulos-3sec-unidad3"
+    ],
+    "totalPublished": 342,
+    "totalScheduled": 286
   }
 ]
