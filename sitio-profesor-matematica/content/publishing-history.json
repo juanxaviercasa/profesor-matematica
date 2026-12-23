@@ -907,5 +907,16 @@
     ],
     "totalPublished": 336,
     "totalScheduled": 292
+  },
+  {
+    "date": "2026-12-23T06:49:35.675Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "factorizacion-3sec-unidad3",
+      "metodos-operativos-3sec-unidad3",
+      "operaciones-basicas-en-z-3sec-unidad3"
+    ],
+    "totalPublished": 339,
+    "totalScheduled": 289
   }
 ]
