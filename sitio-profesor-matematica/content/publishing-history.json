@@ -940,5 +940,16 @@
     ],
     "totalPublished": 345,
     "totalScheduled": 283
+  },
+  {
+    "date": "2026-12-24T19:21:07.377Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "fracciones-algebraicas-3sec-unidad4",
+      "graficos-estadisticos-3sec-unidad4",
+      "mcd-y-mcm-3sec-unidad4"
+    ],
+    "totalPublished": 348,
+    "totalScheduled": 280
   }
 ]
