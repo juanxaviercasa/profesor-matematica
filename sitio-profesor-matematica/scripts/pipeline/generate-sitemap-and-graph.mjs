@@ -13,7 +13,6 @@ const staticUrls = [
   "/blog",
   "/herramientas",
   "/diagnostico/funciones",
-  "/laboratorio",
   "/cursos/funciones-para-calculo",
   "/contacto",
   "/privacidad",
