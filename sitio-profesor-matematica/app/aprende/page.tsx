@@ -23,7 +23,7 @@ export default function AprendeIndexPage() {
       <p className="eyebrow">SISTEMA ZÉNIT · BIBLIOTECA GRATUITA</p>
       <h1>Encuentra una idea. <em>Entiéndela y ponla a prueba.</em></h1>
       <p className="learn-portal-lead">Lee explicaciones, resuelve ejercicios y practica con laboratorios para estudiar desde secundaria hasta los primeros ciclos universitarios. Elige un nivel, abre un tema y avanza a tu ritmo.</p>
-      <div className="learn-portal-actions"><Link href="/blog" className="button">Explorar la biblioteca →</Link><Link href="/laboratorio" className="button secondary">Probar un laboratorio →</Link></div>
+      <div className="learn-portal-actions"><Link href="/blog" className="button">Explorar la biblioteca →</Link><Link href="https://academia.sistemazenit.com/aula" className="button secondary">Probar un laboratorio →</Link></div>
     </div><aside className="learn-portal-index" aria-label="Resumen de la biblioteca"><span>MAPA DE APRENDIZAJE</span><strong>Idea → representación → comprobación</strong><p>Empieza donde estés y conecta cada explicación con una acción.</p><b>{publishedLessons.length} temas disponibles</b></aside></section>
     <section className="wrap learn-portal-progress" aria-label="Tu progreso"><LessonProgressOverview total={LESSONS_INDEX.filter(lesson => lesson.publishStatus === "published").length} /></section>
     <section className="wrap learn-areas" aria-labelledby="learn-areas-title"><div className="learn-section-heading"><div><p className="eyebrow">Elige tu recorrido</p><h2 id="learn-areas-title">Descubre por nivel y área.</h2></div><p>Explora una familia completa o entra directamente al curso que necesitas hoy.</p></div>

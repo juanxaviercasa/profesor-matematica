@@ -88,7 +88,7 @@ export default function ModuleOne() {
             </>}
           </div>
           {lesson.id==="representaciones" &&
-            <Link className="button secondary" href="/laboratorio/representaciones-de-funciones">Abrir laboratorio de representaciones</Link>}
+            <Link className="button secondary" href="https://academia.sistemazenit.com/aula">Abrir laboratorio de representaciones</Link>}
         </article>)}
         <article id="practica">
           <div className="lesson-label"><span>05</span><small>Práctica</small></div>

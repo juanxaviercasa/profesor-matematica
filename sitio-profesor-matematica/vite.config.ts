@@ -69,6 +69,7 @@ export default defineConfig(async ({ command }) => {
         inspectorPort: false,
         config: {
           ...localBindingConfig,
+          ...(command === "build" ? { d1_databases: [...localBindingConfig.d1_databases, {"binding": "CAMPUS", "database_name": "academia-zenit-accesos", "database_id": "19d72b2f-409f-4600-a0cc-d062165dd371"}] } : {}),
           ...(command === "serve"
             ? {
                 services: [

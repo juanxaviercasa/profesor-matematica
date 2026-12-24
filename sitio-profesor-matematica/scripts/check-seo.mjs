@@ -14,7 +14,7 @@ assert.equal(new Set(urls).size,urls.length,"URLs duplicadas");
 assert.ok(urls.every(u=>u===base||(u.startsWith(base+"/")&&!u.includes("?")&&!u.endsWith("/"))),"Sólo URLs canónicas");
 assert.doesNotMatch(xml,/<lastmod>|<changefreq>|<priority>/,"No inventar última modificación");
 const urlset=new Set(urls);
-for(const page of ["/","/contacto","/privacidad","/empieza","/blog","/aprende","/herramientas","/laboratorio","/diagnostico/funciones","/sobre-mi","/profesor-matematicas-lima","/clase/funciones-antes-de-calculo","/cursos/funciones-para-calculo","/curso/funciones-sin-vacios/modulo-1","/recursos"]){
+for(const page of ["/","/contacto","/privacidad","/empieza","/blog","/aprende","/herramientas","/diagnostico/funciones","/sobre-mi","/profesor-matematicas-lima","/clase/funciones-antes-de-calculo","/cursos/funciones-para-calculo","/curso/funciones-sin-vacios/modulo-1","/recursos"]){
  assert.ok(urlset.has(base+(page==="/"?"":page)),"Falta ruta pública: "+page);
 }
 for(const page of ["/webinars/funciones-antes-del-calculo","/ruta-funciones-uni","/aprende/funciones"]){

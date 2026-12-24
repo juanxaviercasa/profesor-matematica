@@ -1,9 +1,12 @@
+import { guardLab } from "./lab-access";
 import handler from "vinext/server/fetch-handler";
 import { runWithConnectorBinding } from "../lib/connector-context";
 import type { ConnectorBinding } from "../lib/connector-contract.mjs";
 
 export default {
-  fetch(request: Request, env: Cloudflare.Env, ctx: ExecutionContext<{ CONNECTORS?: ConnectorBinding }>) {
+  async fetch(request: Request, env: Cloudflare.Env, ctx: ExecutionContext<{ CONNECTORS?: ConnectorBinding }>) {
+    const gate = await guardLab(request, (env as unknown as {CAMPUS?: D1Database}).CAMPUS);
+    if (gate instanceof Response) return gate;
     let binding = ctx.props?.CONNECTORS;
     // Local preview emulates the same request-scoped capability. This branch and
     // the auxiliary service binding are absent from production builds.
@@ -23,6 +26,11 @@ export default {
         },
       };
     }
-    return runWithConnectorBinding(binding, () => handler.fetch(request, env, ctx));
+    const response = await runWithConnectorBinding(binding, () => handler.fetch(request, env, ctx));
+    if (!gate) return response;
+    const secured = new Response(response.body, response);
+    secured.headers.set("Cache-Control","private, no-store");
+    secured.headers.set("X-Robots-Tag","noindex, nofollow");
+    return secured;
   },
 };

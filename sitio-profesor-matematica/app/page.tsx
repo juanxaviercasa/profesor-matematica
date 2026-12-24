@@ -106,7 +106,7 @@ export default function Home() {
             </p>
             <div className="actions">
               <Link className="button" href="/aprende?utm_source=sitio&utm_medium=home&utm_campaign=ruta_gratuita">Explorar materias <span aria-hidden="true">↗</span></Link>
-              <Link className="text-link" href="/laboratorio?utm_source=sitio&utm_medium=home&utm_campaign=ruta_gratuita">Probar laboratorios <span aria-hidden="true">→</span></Link>
+              <Link className="text-link" href="https://academia.sistemazenit.com/aula">Laboratorios para alumnos <span aria-hidden="true">→</span></Link>
             </div>
             <p className="aura-hero-footnote"><span aria-hidden="true" className="aura-footnote-rule"/> Prueba con a, h y k: descubre cómo se transforma una parábola.</p>
           </div>

@@ -48,7 +48,7 @@ export default function Learn() {
             <p className="eyebrow">Aprende haciendo</p>
             <h2>Explora una función cuadrática</h2>
             <p>Comprueba cómo sus parámetros cambian la posición, orientación y apertura de la gráfica.</p>
-            <Link className="button secondary" href="/laboratorio/transformaciones-de-funciones">
+            <Link className="button secondary" href="https://academia.sistemazenit.com/aula">
               Abrir laboratorio
             </Link>
           </div>

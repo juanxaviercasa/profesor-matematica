@@ -31,6 +31,6 @@ export default function HerramientasPage() {
       <div><b>03 · Comprueba</b><span>Contrasta tus predicciones con el resultado.</span></div>
     </section>
     <section id="herramientas" className="tools-directory" aria-label="Catálogo de herramientas interactivas"><HerramientasInteractiveHub /></section>
-    <section className="public-end-cta public-tools-end"><p>¿Prefieres estudiar un tema con explicación y ejercicios?</p><div><Link className="button secondary" href="/blog">Explorar la biblioteca</Link><Link className="text-link" href="/laboratorio">Laboratorios de funciones</Link></div></section>
+    <section className="public-end-cta public-tools-end"><p>¿Prefieres estudiar un tema con explicación y ejercicios?</p><div><Link className="button secondary" href="/blog">Explorar la biblioteca</Link><Link className="text-link" href="https://academia.sistemazenit.com/aula">Laboratorios de funciones</Link></div></section>
   </main><Footer/></>;
 }

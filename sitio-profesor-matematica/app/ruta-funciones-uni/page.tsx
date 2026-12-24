@@ -30,7 +30,7 @@ export default function Page() {
             <h1>Funciones y límites con <em>nivel UNI.</em></h1>
             <p className="lead">Una secuencia completa para pasar de reconocer una función a justificar límites, sin vacíos entre la secundaria, la preparación preuniversitaria y el primer ciclo.</p>
             <div className="actions">
-              <Link className="button offer-primary" href="/laboratorio">Entrar a Zénit Lab</Link>
+              <Link className="button offer-primary" href="https://academia.sistemazenit.com/aula">Entrar a Zénit Lab</Link>
               <Link className="text-link light-link" href="/diagnostico/funciones">Medir mi nivel</Link>
             </div>
           </div>
