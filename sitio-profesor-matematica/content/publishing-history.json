@@ -929,5 +929,16 @@
     ],
     "totalPublished": 342,
     "totalScheduled": 286
+  },
+  {
+    "date": "2026-12-24T06:58:07.501Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "tabla-de-distribucion-de-frecuencias-para-datos-agrupados-3sec-unidad3",
+      "angulos-verticales-3sec-unidad4",
+      "ecuacion-de-primer-grado-3sec-unidad4"
+    ],
+    "totalPublished": 345,
+    "totalScheduled": 283
   }
 ]
