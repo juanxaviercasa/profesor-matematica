@@ -951,5 +951,16 @@
     ],
     "totalPublished": 348,
     "totalScheduled": 280
+  },
+  {
+    "date": "2026-12-25T07:18:18.278Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "mcd-y-mcm-de-expresiones-algebraicas-3sec-unidad4",
+      "planteo-de-ecuaciones-3sec-unidad4",
+      "problemas-de-calendarios-3sec-unidad4"
+    ],
+    "totalPublished": 351,
+    "totalScheduled": 277
   }
 ]

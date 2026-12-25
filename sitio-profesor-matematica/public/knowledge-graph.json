@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-24T19:21:07.419Z",
+  "generatedAt": "2026-12-25T07:18:18.323Z",
   "totalLessons": 628,
-  "publishedLessons": 348,
-  "scheduledLessons": 280,
+  "publishedLessons": 351,
+  "scheduledLessons": 277,
   "baseUrl": "https://sistemazenit.com",
   "nodes": [
     {
@@ -3326,7 +3326,7 @@
       "course": "algebra",
       "grade": 3,
       "appEngine": "PolynomialAlgebraLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -3338,7 +3338,7 @@
       "course": "razonamiento-matematico",
       "grade": 3,
       "appEngine": "LogicalReasoningLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -3350,7 +3350,7 @@
       "course": "aritmetica",
       "grade": 3,
       "appEngine": "NumberTheoryLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
