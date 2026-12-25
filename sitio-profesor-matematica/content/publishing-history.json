@@ -962,5 +962,16 @@
     ],
     "totalPublished": 351,
     "totalScheduled": 277
+  },
+  {
+    "date": "2026-12-25T19:09:39.547Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "problemas-sobre-calendarios-3sec-unidad4",
+      "problemas-sobre-relacion-de-tiempos-3sec-unidad4",
+      "propiedades-de-los-numeros-3sec-unidad4"
+    ],
+    "totalPublished": 354,
+    "totalScheduled": 274
   }
 ]
