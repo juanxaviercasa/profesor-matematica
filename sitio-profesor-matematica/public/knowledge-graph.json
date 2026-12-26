@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-26T06:55:30.009Z",
+  "generatedAt": "2026-12-26T17:54:28.554Z",
   "totalLessons": 628,
-  "publishedLessons": 357,
-  "scheduledLessons": 271,
+  "publishedLessons": 360,
+  "scheduledLessons": 268,
   "baseUrl": "https://sistemazenit.com",
   "nodes": [
     {
@@ -3434,7 +3434,7 @@
       "course": "razonamiento-matematico",
       "grade": 3,
       "appEngine": "LogicalReasoningLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 8
     },
@@ -3446,7 +3446,7 @@
       "course": "razonamiento-matematico",
       "grade": 3,
       "appEngine": "LogicalReasoningLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 16
     },
@@ -3458,7 +3458,7 @@
       "course": "estadistica-y-probabilidad",
       "grade": 3,
       "appEngine": "StatisticsProbabilityLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 14
     },

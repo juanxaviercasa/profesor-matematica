@@ -984,5 +984,16 @@
     ],
     "totalPublished": 357,
     "totalScheduled": 271
+  },
+  {
+    "date": "2026-12-26T17:54:28.511Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "cronometria-3sec-unidad5",
+      "edades-3sec-unidad5",
+      "medidas-de-tendencia-central-3sec-unidad5"
+    ],
+    "totalPublished": 360,
+    "totalScheduled": 268
   }
 ]
