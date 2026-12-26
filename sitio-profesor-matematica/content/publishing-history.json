@@ -973,5 +973,16 @@
     ],
     "totalPublished": 354,
     "totalScheduled": 274
+  },
+  {
+    "date": "2026-12-26T06:55:29.973Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "proporcionalidad-geometrica-3sec-unidad4",
+      "relaciones-de-tiempo-3sec-unidad4",
+      "semejanza-de-triangulos-3sec-unidad4"
+    ],
+    "totalPublished": 357,
+    "totalScheduled": 271
   }
 ]
