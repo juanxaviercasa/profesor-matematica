@@ -995,5 +995,16 @@
     ],
     "totalPublished": 360,
     "totalScheduled": 268
+  },
+  {
+    "date": "2026-12-26T22:35:22.397Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "numeros-reales-3sec-unidad5",
+      "numeros-reales-intervalos-y-valor-absoluto-3sec-unidad5",
+      "ordenamiento-lineal-3sec-unidad5"
+    ],
+    "totalPublished": 363,
+    "totalScheduled": 265
   }
 ]
