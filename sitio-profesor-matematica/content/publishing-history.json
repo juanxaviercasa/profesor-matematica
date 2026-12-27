@@ -1017,5 +1017,16 @@
     ],
     "totalPublished": 366,
     "totalScheduled": 262
+  },
+  {
+    "date": "2026-12-27T18:19:12.884Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "problemas-sobre-edades-3sec-unidad5",
+      "r-t-de-un-angulo-en-posicion-normal-3sec-unidad5",
+      "radicales-3sec-unidad5"
+    ],
+    "totalPublished": 369,
+    "totalScheduled": 259
   }
 ]
