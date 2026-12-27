@@ -1006,5 +1006,16 @@
     ],
     "totalPublished": 363,
     "totalScheduled": 265
+  },
+  {
+    "date": "2026-12-27T06:47:29.093Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "ordenamiento-lineal-y-circular-3sec-unidad5",
+      "perimetro-y-area-de-figuras-geometricas-3sec-unidad5",
+      "perimetros-y-area-de-figuras-geometricas-3sec-unidad5"
+    ],
+    "totalPublished": 366,
+    "totalScheduled": 262
   }
 ]
