@@ -1,9 +1,9 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-27T18:19:12.929Z",
+  "generatedAt": "2026-12-27T22:44:52.437Z",
   "totalLessons": 628,
-  "publishedLessons": 369,
-  "scheduledLessons": 259,
+  "publishedLessons": 372,
+  "scheduledLessons": 256,
   "baseUrl": "https://sistemazenit.com",
   "nodes": [
     {
@@ -3578,7 +3578,7 @@
       "course": "algebra",
       "grade": 3,
       "appEngine": "EquationInequalityLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 16
     },
@@ -3590,7 +3590,7 @@
       "course": "geometria",
       "grade": 3,
       "appEngine": "GeometryInteractiveLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 0
     },
@@ -3602,7 +3602,7 @@
       "course": "algebra",
       "grade": 3,
       "appEngine": "EquationInequalityLab",
-      "publishStatus": "scheduled",
+      "publishStatus": "published",
       "onionLayer": 3,
       "exerciseCount": 16
     },

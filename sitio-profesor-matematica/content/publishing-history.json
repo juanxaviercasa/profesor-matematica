@@ -1028,5 +1028,16 @@
     ],
     "totalPublished": 369,
     "totalScheduled": 259
+  },
+  {
+    "date": "2026-12-27T22:44:52.395Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "sistema-de-ecuaciones-lineales-3sec-unidad5",
+      "despliegue-de-solidos-3sec-unidad6",
+      "ecuacion-cuadratica-3sec-unidad6"
+    ],
+    "totalPublished": 372,
+    "totalScheduled": 256
   }
 ]
