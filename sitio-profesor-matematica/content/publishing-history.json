@@ -1039,5 +1039,16 @@
     ],
     "totalPublished": 372,
     "totalScheduled": 256
+  },
+  {
+    "date": "2026-12-28T07:39:39.675Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "ecuacion-cuadratica-o-de-segundo-grado-3sec-unidad6",
+      "inecuaciones-lineales-3sec-unidad6",
+      "magnitudes-proporcionales-3sec-unidad6"
+    ],
+    "totalPublished": 375,
+    "totalScheduled": 253
   }
 ]
