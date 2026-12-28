@@ -1050,5 +1050,16 @@
     ],
     "totalPublished": 375,
     "totalScheduled": 253
+  },
+  {
+    "date": "2026-12-28T23:09:32.977Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "medidas-de-dispersion-para-datos-sin-agrupar-3sec-unidad6",
+      "operadores-matematicos-3sec-unidad6",
+      "ordenamiento-por-categorias-3sec-unidad6"
+    ],
+    "totalPublished": 378,
+    "totalScheduled": 250
   }
 ]
