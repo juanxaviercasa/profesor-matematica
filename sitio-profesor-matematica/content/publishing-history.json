@@ -1061,5 +1061,16 @@
     ],
     "totalPublished": 378,
     "totalScheduled": 250
+  },
+  {
+    "date": "2026-12-29T07:51:09.803Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "planos-y-mapas-a-escala-3sec-unidad6",
+      "razones-y-proporciones-3sec-unidad6",
+      "reduccion-al-primer-cuadrante-3sec-unidad6"
+    ],
+    "totalPublished": 381,
+    "totalScheduled": 247
   }
 ]
