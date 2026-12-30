@@ -1094,5 +1094,16 @@
     ],
     "totalPublished": 387,
     "totalScheduled": 241
+  },
+  {
+    "date": "2026-12-30T20:00:10.388Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "conteo-de-figuras-3sec-unidad7",
+      "geometria-del-espacio-3sec-unidad7",
+      "inecuaciones-cuadraticas-3sec-unidad7"
+    ],
+    "totalPublished": 390,
+    "totalScheduled": 238
   }
 ]
