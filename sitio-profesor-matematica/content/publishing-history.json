@@ -1083,5 +1083,16 @@
     ],
     "totalPublished": 384,
     "totalScheduled": 244
+  },
+  {
+    "date": "2026-12-30T07:33:11.114Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "angulo-diedro-y-poliedros-3sec-unidad7",
+      "angulos-diedros-y-angulos-poliedros-3sec-unidad7",
+      "circunferencia-trigonometrica-3sec-unidad7"
+    ],
+    "totalPublished": 387,
+    "totalScheduled": 241
   }
 ]
