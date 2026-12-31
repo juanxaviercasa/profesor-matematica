@@ -1105,5 +1105,16 @@
     ],
     "totalPublished": 390,
     "totalScheduled": 238
+  },
+  {
+    "date": "2026-12-31T07:37:29.484Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "inecuaciones-lineales-y-cuadraticas-3sec-unidad7",
+      "poliedro-3sec-unidad7",
+      "poliedros-regulares-3sec-unidad7"
+    ],
+    "totalPublished": 393,
+    "totalScheduled": 235
   }
 ]
