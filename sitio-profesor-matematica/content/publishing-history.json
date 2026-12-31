@@ -1116,5 +1116,16 @@
     ],
     "totalPublished": 393,
     "totalScheduled": 235
+  },
+  {
+    "date": "2026-12-31T20:21:58.197Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "porcentajes-3sec-unidad7",
+      "regla-de-tres-simple-y-compuesta-3sec-unidad7",
+      "sucesiones-3sec-unidad7"
+    ],
+    "totalPublished": 396,
+    "totalScheduled": 232
   }
 ]
