@@ -1138,5 +1138,16 @@
     ],
     "totalPublished": 399,
     "totalScheduled": 229
+  },
+  {
+    "date": "2027-01-01T20:38:49.226Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "identidades-trigonometricas-auxiliares-3sec-unidad8",
+      "identidades-trigonometricas-i-3sec-unidad8",
+      "identidades-trigonometricas-ii-3sec-unidad8"
+    ],
+    "totalPublished": 402,
+    "totalScheduled": 226
   }
 ]
