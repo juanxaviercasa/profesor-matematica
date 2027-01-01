@@ -1127,5 +1127,16 @@
     ],
     "totalPublished": 396,
     "totalScheduled": 232
+  },
+  {
+    "date": "2027-01-01T07:49:18.696Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "certezas-3sec-unidad8",
+      "funciones-3sec-unidad8",
+      "funciones-especiales-3sec-unidad8"
+    ],
+    "totalPublished": 399,
+    "totalScheduled": 229
   }
 ]
