@@ -1160,5 +1160,16 @@
     ],
     "totalPublished": 405,
     "totalScheduled": 223
+  },
+  {
+    "date": "2027-01-02T18:49:55.434Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "probabilidades-3sec-unidad8",
+      "progresion-geometrica-3sec-unidad8",
+      "promedios-3sec-unidad8"
+    ],
+    "totalPublished": 408,
+    "totalScheduled": 220
   }
 ]
