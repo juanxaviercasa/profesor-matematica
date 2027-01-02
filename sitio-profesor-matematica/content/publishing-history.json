@@ -1149,5 +1149,16 @@
     ],
     "totalPublished": 402,
     "totalScheduled": 226
+  },
+  {
+    "date": "2027-01-02T07:26:19.901Z",
+    "batchCount": 3,
+    "publishedSlugs": [
+      "interes-simple-3sec-unidad8",
+      "perimetro-y-area-de-regiones-sombreadas-3sec-unidad8",
+      "prisma-y-piramide-3sec-unidad8"
+    ],
+    "totalPublished": 405,
+    "totalScheduled": 223
   }
 ]
